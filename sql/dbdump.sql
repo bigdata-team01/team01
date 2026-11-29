@@ -1,4 +1,5 @@
 /*M!999999\- enable the sandbox mode */
+-- 작성자: 박선영
 -- MariaDB dump 10.19  Distrib 10.11.16-MariaDB, for Win64 (AMD64)
 --
 -- Host: 127.0.0.1    Database: team01
