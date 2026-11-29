@@ -139,10 +139,12 @@ function crud_page_start(string $title): void
         dl.info dd { margin: 0; font-weight: 600; }
         .muted { color: #aaaaaa; font-weight: 400; }
 
+        /* 표가 카드보다 넓으면 창 크기와 상관없이 카드 안에서 가로 스크롤합니다. */
+        .table-wrap { overflow-x: auto; }
+
         @media (max-width: 860px) {
             .filters { grid-template-columns: 1fr 1fr; }
             .detail-grid { grid-template-columns: 1fr; }
-            .table-wrap { overflow-x: auto; }
         }
     </style>
     <div class="container">
